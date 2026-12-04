@@ -1,0 +1,24 @@
+{
+  "id": "2026-12-06-b00fa6482d66629c",
+  "date": "2026-12-06",
+  "reference": "누가복음 11:14-26",
+  "service": "sunday-morning-adult",
+  "relativePath": "2026/12062026/luk-11-14-e96a7478.html",
+  "versions": {
+    "skill": "bnoc-passage-reader",
+    "version": "1.2.0",
+    "sha256": "115bac33dade9be8b61a57a15abdb4d4a2c67bdb8ef6e04e163cad6d155b1502"
+  },
+  "publicationStatus": "published",
+  "htmlSha256": "cc6a660be56fc24acab6fd047c691dccd4a6955d5b3f1e0bb13fdbfeadd93f16",
+  "files": {
+    "2026/12062026/luk-11-14-e96a7478.html": "cc6a660be56fc24acab6fd047c691dccd4a6955d5b3f1e0bb13fdbfeadd93f16",
+    "2026/12062026/og.png": "9115bdebf6f5f7318a3c817b2b9f56f5124aaddcb26181213edc81369d9c95f3",
+    "2026/12062026/apple-touch-icon.png": "12c94b3711348df8df1c97ea81c80c16c2dc142eabd7898d16785eecb3c61082",
+    "2026/12062026/favicon.svg": "40fb5c3b2ca4baa2050a07269a15de6d038dfed0608bcf0566ac71abf04d5158",
+    "2026/12062026/share.json": "06b654e40252965995de2deca60ebd1bb579824f7ab988512c477de403cc1899"
+  },
+  "reviewedInputsSha256": "afa1c9498d0adc36176d0a0a296c064dd6420f4139a08e6ecdd653c1780ec0d6",
+  "auditSha256": "44a34bd60a37a4bd0e18f59fe12c68a6b776b081b791cda134e96b0aa44cba89",
+  "reviewModel": "Codex의 같은 모델을 사용한 새 독립 하위 대화 (/root/source_review). 원고 작성 대화와 작업 기록은 읽지 않았고, review-request.md가 지정한 초안·본문 및 필요한 준비서 항목만 대조함."
+}
