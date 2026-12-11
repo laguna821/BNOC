@@ -1,0 +1,24 @@
+{
+  "id": "2026-12-13-372a4fb19b88d7c2",
+  "date": "2026-12-13",
+  "reference": "누가복음 11:27-28",
+  "service": "sunday-morning-adult",
+  "relativePath": "2026/12132026/luk-11-27-6c590839.html",
+  "versions": {
+    "skill": "bnoc-passage-reader",
+    "version": "1.2.0",
+    "sha256": "115bac33dade9be8b61a57a15abdb4d4a2c67bdb8ef6e04e163cad6d155b1502"
+  },
+  "publicationStatus": "published",
+  "htmlSha256": "d653b4cd188c02544fd1be62a3a2653fa18558dfe92f337c0b258295b2a36f09",
+  "files": {
+    "2026/12132026/luk-11-27-6c590839.html": "d653b4cd188c02544fd1be62a3a2653fa18558dfe92f337c0b258295b2a36f09",
+    "2026/12132026/og.png": "9115bdebf6f5f7318a3c817b2b9f56f5124aaddcb26181213edc81369d9c95f3",
+    "2026/12132026/apple-touch-icon.png": "12c94b3711348df8df1c97ea81c80c16c2dc142eabd7898d16785eecb3c61082",
+    "2026/12132026/favicon.svg": "40fb5c3b2ca4baa2050a07269a15de6d038dfed0608bcf0566ac71abf04d5158",
+    "2026/12132026/share.json": "788dabeeae6328332ebd672a94831256d5f98acaa297fdf796f3e2aca917880e"
+  },
+  "reviewedInputsSha256": "8ea0d5b57efb5763e92822594716973f84ea98a9a58cf83e9bafac49d193bcb2",
+  "auditSha256": "78462243e9539370f522b34f18bbec99375e55bcc9e8ddb6bc3195ea76471331",
+  "reviewModel": "현재 호스트 Codex에서 원고 작성 대화와 분리된 같은 모델의 새 하위 대화. 독립 검토자이자 독자1로 읽음. 작성 대화·작성 메모·이전 검토 기록은 읽지 않음."
+}
